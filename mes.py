@@ -1,0 +1,26 @@
+mes = int(input("escolha um número entre 1 e 12: "))
+match mes:
+    case 1:
+        print ("Janeiro")
+    case 2:
+        print ("fevereiro")
+    case 3:
+        print ("março")
+    case 4:
+        print ("abril")
+    case 5:
+        print ("Maio")
+    case 6:
+        print ("junho")
+    case 7:
+        print ("Julho")
+    case 8:
+        print ("Agosto")
+    case 9:
+        print ("Setembro")
+    case 10:
+        print ("Outubro")
+    case 11:
+        print ("Novembro")
+    case 12:
+        print ("Dezembro")
